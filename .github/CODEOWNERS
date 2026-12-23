@@ -10,6 +10,7 @@
 /servicos/fechamento-fiscal/producao.env    @BMC-Projetos/fechamento-donos @BMC-Projetos/ti-bmc
 /servicos/intranet/producao.env             @BMC-Projetos/intranet-donos @BMC-Projetos/ti-bmc
 /servicos/rocky-agent/producao.env          @BMC-Projetos/rocky-donos @BMC-Projetos/ti-bmc
+/servicos/central-chamados/producao.env     @BMC-Projetos/central-donos @BMC-Projetos/ti-bmc
 
 # Validação e regras do repositório: só TI
 /.github/                                   @BMC-Projetos/ti-bmc
